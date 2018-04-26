@@ -16,8 +16,15 @@ Quanto à hierarquia de classes:
 ![](https://github.com/megatron0000/ces22-xadrez/blob/master/Super%20e%20subclasses.jpg)
 ![](https://github.com/megatron0000/ces22-xadrez/blob/master/Display.jpg)
 
+### Chess Engine
 
+Primeiramente, para representar o tabuleiro do jogo, utilizou-se as classes:
+* Square: para representar as posições (casas) no tabuleiro.
+* Boardlike: para representar um tabuleiro generalizado 15x15 (com 255 casas), onde as casas válidas são aquelas entre as linhas 4 a 12 e colunas 4 a 12.
+* Board: para representar o tabuleiro 8x8 e guardar que peça está em cada casa.
 
-## Arquivos
+Para representar as peças, utilizou-se uma superclasse Piece, que tem como subclasses tanto classes que representam as peças do jogo (peão, rei, rainha, etc) e portanto têm suas informações como classes para sinalizar casas vazias ou fora dos limites. Ainda, utilizou-se classes também para realizar os diversos tipos específicos de movimentos do jogo (movimento, movimento com captura, movimento com promoção, etc).
+
+Por fim, há a classe Game, que maneja os elementos supracitados a fim realizar o jogo.
 
 
