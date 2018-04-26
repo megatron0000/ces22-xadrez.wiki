@@ -14,7 +14,7 @@ Utiliza uma metodologia de superclasses e subclasses, onde as subclasses são re
 Quanto à hierarquia de classes:
 
 ![](https://github.com/megatron0000/ces22-xadrez/blob/master/Super%20e%20subclasses.jpg)
-![](https://github.com/megatron0000/ces22-xadrez/blob/master/Display.jpg)
+![](https://github.com/megatron0000/ces22-xadrez/blob/master/Contexts.jpg)
 
 ### Chess Engine
 
