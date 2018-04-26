@@ -9,7 +9,7 @@ Nesse projeto, objetivou-se a criação de um jogo de xadrez a partir de engines
 ## Metodologia
 ### Gui Engine
 
-Utiliza uma metodologia de superclasses e subclasses, onde as subclasses são responsáveis por se desenharem na tela e as superclasses agregam as classes filhas e fazem chamadas para que elas se desenhem.
+Utiliza uma metodologia de hierarquia de classe, onde as classes de hierarquia menor são responsáveis por se desenharem na tela e as de hierarquia maior agregam filhos e fazem chamadas para que eles se desenhem.
 
 Quanto à hierarquia de classes:
 
@@ -26,5 +26,9 @@ Primeiramente, para representar o tabuleiro do jogo, utilizou-se as classes:
 Para representar as peças, utilizou-se uma superclasse Piece, que tem como subclasses tanto classes que representam as peças do jogo (peão, rei, rainha, etc) e portanto têm suas informações como classes para sinalizar casas vazias ou fora dos limites. Ainda, utilizou-se classes também para realizar os diversos tipos específicos de movimentos do jogo (movimento, movimento com captura, movimento com promoção, etc).
 
 Por fim, há a classe Game, que maneja os elementos supracitados a fim realizar o jogo.
+
+### IA
+
+
 
 
