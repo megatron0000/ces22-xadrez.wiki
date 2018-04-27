@@ -33,15 +33,16 @@ Por fim, há a classe Game, que maneja os elementos supracitados a fim realizar 
 
 Com as engines prontas, o próximo passo consistiu em implementar um algoritmo de Inteligência Artificial (IA) ao jogo. Para tal, adotou-se uma estratégia que se encontra disponível em: https://medium.freecodecamp.org/simple-chess-ai-step-by-step-1d55a9266977, com último acesso feito em 26/04/18. A estratégia consiste basicamente na aplicação de dois passos: avaliação do tabuleiro e escolha da melhor jogada.
 
-Avaliação do Tabuleiro
+**Avaliação do Tabuleiro**
 
 Primeiramente, a cada tipo de peça é atribuído um valor (positivo para as brancas e negativo para as pretas), cujo módulo podemos considerar proporcional à sua importância. É razoável esperar que o maior valor pertença ao rei, bem como o menor pertença ao peão. Além disso, sabemos que para cada peça há regiões do tabuleiro que são preferíveis em relação a outras. Por exemplo, é melhor o rei estar protegido nas primeiras casas do que estar no centro do tabuleiro, onde fica mais vulnerável.
 De posse dessas informações, o algoritmo percorre todas as casas ocupadas do tabuleiro e calcula a situação atual do jogo. Quanto mais positiva, mais favorável às brancas, e o contrário para as pretas.
 
-Escolha da Melhor Jogada
+**Escolha da Melhor Jogada**
 
 Para escolher a “melhor” jogada, a classe Minimax recebe todas as jogadas possíveis e monta recursivamente uma árvore de decisão minimax. De acordo com o lado que está jogando, retorna a jogada de maior de ou menor valor.
 Um possível problema decorrente dessa implantação seria a quantidade elevada de possibilidades, que tornariam o jogo lento e demandaria uma grande quantidade de memória durante sua execução. Para reduzir esse efeito usou-se o alfa beta prunning, um algoritmo que elimina jogadas que não trarão o melhor resultado assim que as identifica, reduzindo consideravelmente a quantidade de jogadas possíveis.
+
 
 
 
