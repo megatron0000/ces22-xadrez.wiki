@@ -45,8 +45,9 @@ Um possível problema decorrente dessa implantação seria a quantidade elevada 
 
 **Implementação da IA**
 
-A implementação foi feita tendo como base o código disponibilizado no seguinte repositório: https://github.com/lhartikk/simple-chess-ai
-A cópia da licença está presente neste repositório.
+A implementação foi feita tendo como base o código disponibilizado no seguinte repositório: https://github.com/lhartikk/simple-chess-ai, no arquivo script.js.
+
+A cópia da licença está presente neste repositório, e as modificações feitas no código consistiram basicamente em sua adaptação ao python 3 e à engine usada para o jogo.
 
 
 
