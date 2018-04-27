@@ -43,7 +43,10 @@ De posse dessas informações, o algoritmo percorre todas as casas ocupadas do t
 Para escolher a “melhor” jogada, a classe Minimax recebe todas as jogadas possíveis e monta recursivamente uma árvore de decisão minimax. De acordo com o lado que está jogando, retorna a jogada de maior de ou menor valor.
 Um possível problema decorrente dessa implantação seria a quantidade elevada de possibilidades, que tornariam o jogo lento e demandaria uma grande quantidade de memória durante sua execução. Para reduzir esse efeito usou-se o alfa beta prunning, um algoritmo que elimina jogadas que não trarão o melhor resultado assim que as identifica, reduzindo consideravelmente a quantidade de jogadas possíveis.
 
+**Implementação da IA**
 
+A implementação foi feita tendo como base o código disponibilizado no seguinte repositório: https://github.com/lhartikk/simple-chess-ai
+A cópia da licença está presente neste repositório.
 
 
 
