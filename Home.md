@@ -27,7 +27,7 @@ Para representar as peças, utilizou-se uma superclasse Piece, que tem como subc
 
 Por fim, há a classe Game, que maneja os elementos supracitados a fim realizar o jogo.
 
-###Inteligência Artificial
+### Inteligência Artificial
 
 Com as engines prontas, o próximo passo consistiu em implementar um algoritmo de Inteligência Artificial (IA) ao jogo. Para tal, adotou-se uma estratégia que se encontra disponível em: https://medium.freecodecamp.org/simple-chess-ai-step-by-step-1d55a9266977, com último acesso feito em 26/04/18. A estratégia consiste basicamente na aplicação de dois passos: avaliação do tabuleiro e escolha da melhor jogada.
 
